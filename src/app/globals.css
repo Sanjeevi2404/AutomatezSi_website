@@ -1,0 +1,291 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-obsidian: #080512;
+  --bg-violet-dark: #130D26;
+  --brand-violet: #8B5CF6;
+  --brand-vivid: #7A39EB;
+  --brand-orchid: #C084FC;
+  --brand-glow: #EE6FFA;
+  --text-primary: #F8FAFC;
+  --text-secondary: #A6A0BC;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #080512;
+  color: #F8FAFC;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 85% 48% at 50% -8%, rgba(122, 57, 235, 0.24), transparent 65%),
+    radial-gradient(ellipse 60% 42% at 88% 28%, rgba(168, 85, 247, 0.14), transparent 60%),
+    radial-gradient(ellipse 65% 50% at 12% 76%, rgba(91, 33, 182, 0.18), transparent 65%),
+    linear-gradient(180deg, #07040F 0%, #0D091D 36%, #130D28 68%, #070410 100%);
+  background-attachment: fixed;
+  color: #F8FAFC;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.legal-content section {
+  scroll-margin-top: 7rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid rgba(139, 92, 246, 0.22);
+  border-radius: 1.5rem;
+  background: linear-gradient(145deg, rgba(24, 19, 44, 0.8) 0%, rgba(11, 8, 22, 0.9) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  padding: 1.5rem;
+  box-shadow:
+    0 22px 55px -20px rgba(0, 0, 0, 0.9),
+    inset 0 1px 0 0 rgba(196, 181, 253, 0.14);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease,
+              box-shadow 0.35s ease;
+  will-change: transform;
+}
+
+.legal-content section:hover {
+  transform: translateY(-6px) scale(1.015);
+  border-color: rgba(168, 85, 247, 0.65);
+  box-shadow:
+    0 28px 70px -15px rgba(0, 0, 0, 0.95),
+    0 0 44px -6px rgba(139, 92, 246, 0.38),
+    inset 0 1px 0 0 rgba(216, 180, 254, 0.28);
+}
+
+@media (min-width: 640px) {
+  .legal-content section {
+    padding: 2rem;
+  }
+}
+
+.legal-content .legal-eyebrow {
+  margin-bottom: 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #c084fc;
+}
+
+.legal-content h2 {
+  margin-bottom: 0.85rem;
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.legal-content p,
+.legal-content li {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: #b5b0c9;
+}
+
+.legal-content p + p {
+  margin-top: 0.75rem;
+}
+
+.legal-content ul,
+.legal-content ol {
+  margin-top: 0.25rem;
+  margin-left: 1.25rem;
+  padding-left: 0.5rem;
+}
+
+.legal-content ul {
+  list-style: disc;
+}
+
+.legal-content ol {
+  list-style: decimal;
+}
+
+.legal-content li + li {
+  margin-top: 0.6rem;
+}
+
+.legal-content strong {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.legal-content a {
+  color: #c084fc;
+  text-decoration: underline;
+  text-decoration-color: rgba(192, 132, 252, 0.45);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.legal-content a:hover {
+  color: #ffffff;
+}
+
+/* Custom sleek midnight-violet scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07040F;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(139, 92, 246, 0.55), rgba(147, 51, 234, 0.3));
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.85);
+}
+
+/* Signature Fluted Vertical Ribbed Glass Columns (Inspired by Orva Reference) */
+.bg-fluted-glass {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.032) 0px,
+    rgba(139, 92, 246, 0.045) 18px,
+    rgba(7, 4, 15, 0.42) 38px,
+    rgba(7, 4, 15, 0.52) 48px
+  );
+}
+
+/* Subtle Violet Dot-Matrix Grid */
+.bg-emerald-grid,
+.bg-violet-grid {
+  background-image: radial-gradient(rgba(168, 85, 247, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Luxury Obsidian-Plum Glass Card */
+.glass-card {
+  background: linear-gradient(145deg, rgba(24, 19, 44, 0.80) 0%, rgba(11, 8, 22, 0.90) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(139, 92, 246, 0.22);
+  box-shadow:
+    0 22px 55px -20px rgba(0, 0, 0, 0.9),
+    inset 0 1px 0 0 rgba(196, 181, 253, 0.14);
+}
+
+.glass-card-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease,
+              box-shadow 0.35s ease;
+  will-change: transform;
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-6px) scale(1.015);
+  border-color: rgba(168, 85, 247, 0.65);
+  box-shadow:
+    0 28px 70px -15px rgba(0, 0, 0, 0.95),
+    0 0 44px -6px rgba(139, 92, 246, 0.38),
+    inset 0 1px 0 0 rgba(216, 180, 254, 0.28);
+}
+
+/* Rotating Conic Border Beam */
+.border-beam-btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.border-beam-btn::before {
+  content: "";
+  position: absolute;
+  inset: -120%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 255deg,
+    #7A39EB 295deg,
+    #EE6FFA 335deg,
+    transparent 360deg
+  );
+  animation: beamSpin 3.6s linear infinite;
+  z-index: -2;
+}
+.border-beam-btn::after {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #1E143B 0%, #100B22 55%, #1A1136 100%);
+  z-index: -1;
+}
+
+/* Animated Sheen Sweep */
+.sheen-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.sheen-sweep::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.24) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+.sheen-sweep:hover::before {
+  left: 165%;
+}
+
+/* Radiant Lavender-Violet Headline Gradient */
+.text-wa-gradient,
+.text-violet-gradient {
+  background: linear-gradient(135deg, #FFFFFF 0%, #E9D5FF 36%, #C084FC 70%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Radiant Orchid-Purple Horizon Halo (Hero Dashboard Top Edge) */
+.hero-horizon-glow {
+  background: radial-gradient(
+    ellipse 62% 55% at 50% 60%,
+    rgba(238, 111, 250, 0.55) 0%,
+    rgba(139, 92, 246, 0.42) 38%,
+    rgba(122, 57, 235, 0.16) 68%,
+    transparent 100%
+  );
+}
+
+/* SVG energy pulse path */
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+.animate-dash-flow {
+  stroke-dasharray: 8 8;
+  animation: dashFlow 1.2s linear infinite;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
